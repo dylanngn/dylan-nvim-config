@@ -6,7 +6,7 @@ local gh = function(repo) return 'https://github.com/' .. repo end
 -- Plugin specs: { src = url, version = tag/range/branch, name = dir }
 local plugins = {
   -- UI / Core UX
-  { src = gh 'folke/tokyonight.nvim' },
+  { src = gh 'navarasu/onedark.nvim' },
   { src = gh 'folke/which-key.nvim' },
   { src = gh 'folke/todo-comments.nvim' },
   { src = gh 'folke/snacks.nvim' },

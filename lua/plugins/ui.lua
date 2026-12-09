@@ -1,21 +1,33 @@
---[[ UI Plugins ]] -- tokyonight, mini.statusline/tabline, which-key, todo-comments, fidget
+--[[ UI Plugins ]] -- onedark, mini.statusline/tabline, which-key, todo-comments, fidget
 
--- Colorscheme: tokyonight-night
-require('tokyonight').setup {
-  style = 'night',
+-- Colorscheme: One Dark (Atom-inspired)
+require('onedark').setup {
+  style = 'darker',    -- dark, darker, cool, deep, warm, warmer, light
   transparent = false,
-  terminal_colors = true,
-  styles = {
-    comments = { italic = false },
-    keywords = { italic = false },
-    functions = {},
-    variables = {},
+  term_colors = true,
+  ending_tildes = false,
+  cmp_itemkind_reverse = false,
+  code_style = {
+    comments = 'italic',
+    keywords = 'none',
+    functions = 'none',
+    strings = 'none',
+    variables = 'none',
   },
-  on_colors = function(colors)
-    colors.border = colors.blue1
-  end,
+  lualine = {
+    transparent = false,
+  },
+  colors = {
+    -- Custom overrides if needed
+    -- bg0 = '#1e2127',
+    -- fg = '#abb2bf',
+  },
+  highlights = {
+    -- Custom highlights
+    -- CursorLine = { bg = '#2c313a' },
+  },
 }
-vim.cmd.colorscheme 'tokyonight-night'
+vim.cmd.colorscheme 'onedark'
 
 -- mini.nvim: icons, statusline, tabline, ai, surround, pairs
 if vim.g.have_nerd_font then
