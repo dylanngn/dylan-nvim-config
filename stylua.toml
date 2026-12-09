@@ -1,0 +1,7 @@
+column_width = 100
+indent_type = "Spaces"
+indent_width = 2
+quote_style = "AutoPreferSingle"
+call_arg_parentheses = "Never"
+collapse_simple_statement = "Always"
+end_of_line = "Lf"

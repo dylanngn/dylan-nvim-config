@@ -1,0 +1,11 @@
+# Neovim pack directory (vim.pack managed plugins)
+# DO NOT ignore nvim-pack-lock.json - it should be tracked!
+# ~/.local/share/nvim/site/pack/core/opt/  <-- not in this repo
+
+# Local state
+lazy-lock.json
+luac/
+*.log
+
+# OS
+.DS_Store
