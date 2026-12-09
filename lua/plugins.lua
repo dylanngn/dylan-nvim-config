@@ -33,6 +33,9 @@ local plugins = {
 
   -- Treesitter
   { src = gh 'nvim-treesitter/nvim-treesitter', version = 'main' },
+
+  -- Session management
+  { src = gh 'rmagatti/auto-session' },
 }
 
 -- Install all plugins
@@ -45,3 +48,4 @@ require 'plugins.editor'
 require 'plugins.lsp'
 require 'plugins.completion'
 require 'plugins.treesitter'
+require 'plugins.session'
