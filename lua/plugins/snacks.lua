@@ -27,7 +27,8 @@ require('snacks').setup {
     sections = {
       { section = 'header' },
       { section = 'keys', gap = 1, padding = 1 },
-      { section = 'startup' },
+      -- startup section requires lazy.nvim; using vim.pack instead
+      { section = 'terminal', cmd = 'fastfetch --logo none --logo-width 0 --logo-height 0 2>/dev/null || neofetch 2>/dev/null || echo "Neovim ready"', height = 10, padding = 1 },
     },
   },
 
